@@ -1,0 +1,46 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# ── Environment variables (NEVER commit these) ────────────────────────────────
+.env
+.env.local
+.env.production
+
+# ── ML models and vector store (too large for Git) ───────────────────────────
+backend/app/ml/saved_models/
+backend/app/ai/knowledge_base/chroma_store/
+
+# ── Node ──────────────────────────────────────────────────────────────────────
+node_modules/
+dist/
+.vite/
+
+# ── Raw data (too large for Git) ──────────────────────────────────────────────
+data/raw/
+data/processed/
+
+# ── Jupyter checkpoints ───────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── VS Code ───────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.vscode/launch.json
+
+# ── PostgreSQL ────────────────────────────────────────────────────────────────
+*.sql.bak
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+celerybeat-schedule

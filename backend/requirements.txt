@@ -1,0 +1,56 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+
+# ── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy[asyncio]
+asyncpg
+alembic
+psycopg2-binary
+
+# ── Validation ────────────────────────────────────────────────────────────────
+pydantic
+pydantic-settings
+
+# ── Auth ──────────────────────────────────────────────────────────────────────
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# ── Task queue ────────────────────────────────────────────────────────────────
+celery
+redis
+flower
+
+# ── AI / LLM ──────────────────────────────────────────────────────────────────
+langchain
+langchain-community
+langchain-groq
+chromadb
+sentence-transformers
+huggingface-hub
+
+# ── ML ────────────────────────────────────────────────────────────────────────
+scikit-learn
+pandas
+numpy
+joblib
+
+# ── HTTP client ───────────────────────────────────────────────────────────────
+httpx
+
+# ── Notifications ─────────────────────────────────────────────────────────────
+sendgrid
+twilio
+
+# ── PDF generation ────────────────────────────────────────────────────────────
+weasyprint
+jinja2
+
+# ── WebSocket ─────────────────────────────────────────────────────────────────
+websockets
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest
+pytest-asyncio
+pytest-cov
